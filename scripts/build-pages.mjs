@@ -73,7 +73,7 @@ ${noindex ? '  <meta name="robots" content="noindex">\n' : ""}  <meta name="them
 
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="/assets/css/site.css?v=20261023" rel="stylesheet">
+  <link href="/assets/css/site.css?v=20261116" rel="stylesheet">
 ${jsonld.map((j) => `  <script type="application/ld+json">\n${JSON.stringify(j, null, 2)}\n  </script>`).join("\n")}
 </head>
 <body>
