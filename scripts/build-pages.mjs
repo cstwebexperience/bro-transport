@@ -132,7 +132,7 @@ ${allLinks.map((l) => `      <a href="${prefix}${l.slug}">${l.label}</a>`).join(
     <button type="button" data-cookie-settings>Setări cookies</button>
     <a class="ft-anpc" href="https://anpc.ro/ce-este-sal/" target="_blank" rel="noopener nofollow">ANPC – Soluționarea alternativă a litigiilor</a>
   </div>
-  <div class="wrap ft-copy">© <span id="y">2026</span> BRO Transport International</div>
+  <div class="wrap ft-copy">© <span id="y">2026</span> BRO Transport International · Made by <a href="https://cstdevs.com" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">CST</a></div>
 </footer>
 `;
 }
