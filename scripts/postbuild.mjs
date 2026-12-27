@@ -23,6 +23,7 @@ const fileOf = (u) => {
 };
 const dec = (s) => s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").trim();
 const pages = [], changed = [];
+const seeded = Object.keys(db).length > 0; // la prima rulare (fără istoric) nu marcăm nimic ca nou
 for (const u of locs) {
   const f = fileOf(u);
   const html = f ? readFileSync(f, "utf8") : "";
@@ -32,7 +33,7 @@ for (const u of locs) {
   let lastmod = prev?.lastmod || (sm.match(new RegExp(`<loc>${u.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc>\\s*<lastmod>([^<]+)`)) || [])[1] || today;
   if (!prev || prev.hash !== h) {
     if (prev) { lastmod = today; changed.push(u); }
-    else if (!sm.includes(`<loc>${u}</loc>`)) { lastmod = today; changed.push(u); }
+    else if (seeded) { lastmod = today; changed.push(u); }
   }
   db[u] = { hash: h, lastmod };
   const t = (html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || u;

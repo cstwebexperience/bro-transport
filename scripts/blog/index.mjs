@@ -18,6 +18,7 @@ import f1 from "./f1.mjs"; import f1x from "./f1x.mjs";
 import f2 from "./f2.mjs"; import f2x from "./f2x.mjs";
 import g1 from "./g1.mjs"; import g1x from "./g1x.mjs";
 import g2 from "./g2.mjs"; import g2x from "./g2x.mjs";
+import h from "./h-agent.mjs"; // agentul SEO automat
 
 const extras = { ...extra1 };
 for (const x of [extra1b, b1x, b2x, c1x, c2x, d1x, d2x, e1x, e2x, f1x, f2x, g1x, g2x])
@@ -30,7 +31,7 @@ const withExtra = (a) => {
   return { ...a, body: a.body.slice(0, i) + x.trim() + "\n\n" + a.body.slice(i) };
 };
 
-export const articles = [...a1, ...a2, ...a3, ...b1, ...b2, ...c1, ...c2, ...d1, ...d2, ...e1, ...e2, ...f1, ...f2, ...g1, ...g2].map(withExtra).sort((x, y) => x.n - y.n);
+export const articles = [...a1, ...a2, ...a3, ...b1, ...b2, ...c1, ...c2, ...d1, ...d2, ...e1, ...e2, ...f1, ...f2, ...g1, ...g2, ...h].map(withExtra).sort((x, y) => x.n - y.n);
 
 export const MAIN = {
   DE: { path: "/transport-persoane-romania-germania", link: "Transport persoane România – Germania", label: "Spre Germania", text: "Plecări zilnice, de la adresă la adresă, în ambele sensuri." },
