@@ -1,6 +1,7 @@
-src/
-.preview/
-node_modules/
-.vercel
 
+.preview/
 .vercel
+.vercel
+node_modules/
+scripts/.changed.txt
+src/

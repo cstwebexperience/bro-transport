@@ -108,19 +108,19 @@ ${FIRMA}
     title: "Politica de cookies | BRO Transport International",
     desc: "Ce cookie-uri și tehnologii similare folosește site-ul BRO Transport International și cum le poți controla.",
     h1: "Politica de cookies",
-    updated: UPDATED,
+    updated: "23 octombrie 2026",
     body: `
         <p>Cookie-urile sunt fișiere mici pe care un site le salvează în browserul tău. Mai jos găsești ce folosește site-ul www.brotransport.ro.</p>
 
         <h2>1. Cookie-uri de măsurare a reclamelor (Google Ads)</h2>
         <p>Folosim eticheta Google (gtag.js) a serviciului Google Ads ca să aflăm câte persoane ne sună după ce au văzut o reclamă de-a noastră. Eticheta poate seta cookie-uri precum <code>_gcl_au</code> și poate transmite către Google informații despre vizită și despre apăsarea butonului de telefon. Detalii: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener nofollow">politica Google privind publicitatea</a>.</p>
-        <p><strong>Aceste cookie-uri se activează doar dacă apeși „Accept”</strong> în caseta afișată la prima vizită. Până atunci, eticheta funcționează în modul de consimțământ Google (Consent Mode v2) cu toate opțiunile pe „refuzat”, fără cookie-uri de publicitate. Îți poți schimba oricând alegerea din linkul <a href="#" data-cookie-settings>Setări cookies</a>, aflat și în subsolul fiecărei pagini.</p>
+        <p><strong>Aceste cookie-uri se activează doar dacă apeși „Accept”</strong> în caseta afișată la prima vizită. Până atunci, eticheta Google nici nu se încarcă: browserul tău nu se conectează la Google și nu se setează niciun cookie de publicitate. Îți poți schimba oricând alegerea din linkul <a href="#" data-cookie-settings>Setări cookies</a>, aflat și în subsolul fiecărei pagini.</p>
 
         <h2>2. Stocare locală necesară</h2>
         <p>Site-ul folosește <code>sessionStorage</code> ca să țină minte, pe durata vizitei, că ai închis caseta „Plecări zilnice”, și <code>localStorage</code> ca să țină minte alegerea ta despre cookie-uri (cheia <code>bro-consent</code>). Acestea nu sunt folosite pentru publicitate.</p>
 
         <h2>3. Servicii externe</h2>
-        <p>Fonturile sunt încărcate de la Google Fonts. Pentru asta, browserul tău se conectează la serverele Google.</p>
+        <p>Fonturile sunt servite direct de pe serverul nostru, nu de la Google Fonts, deci deschiderea paginilor nu trimite adresa ta IP către Google.</p>
 
         <h2>4. Cum controlezi cookie-urile</h2>
         <p>Poți șterge sau bloca cookie-urile din setările browserului. Poți dezactiva reclamele personalizate Google din <a href="https://adssettings.google.com" target="_blank" rel="noopener nofollow">setările de reclame Google</a>.</p>
