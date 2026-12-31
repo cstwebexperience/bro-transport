@@ -83,4 +83,150 @@ export default [
       ["Pot călători doar cu poza buletinului pe telefon?", "Nu. O fotografie nu ține loc de act de identitate. Ai nevoie de cartea de identitate sau de pașaport, în original și valabile."],
     ],
   },
+
+  {
+    n: 74, published: true, date: "2026-12-31", group: "Mașini pe platformă", main: "AUTO",
+    slug: "cum-aduci-masina-din-olanda-belgia",
+    title: "Mașină din Olanda sau Belgia: acte, numere, transport",
+    desc: "Ai cumpărat o mașină din Olanda sau Belgia? Ce acte ceri, cum se face exportul la RDW, ce e placa X din Belgia și cum o aduci pe platformă în România.",
+    h1: "Cum aduci o mașină din Olanda sau Belgia în România",
+    cardText: "Exportul la RDW, placa X din Belgia, Car-Pass și actele cerute de RAR.",
+    ...IMG.platforma,
+    imgAlt: "Mașină transportată pe platformă dublă axă din Olanda și Belgia spre România",
+    related: ["cum-aduci-masina-din-germania", "inmatriculare-masina-adusa-din-germania"],
+    intro: `
+<p><strong>Ca să aduci o mașină din Olanda, o scoți din evidența RDW și primești certificatul de export. Din Belgia, ceri de la vânzător certificatul de înmatriculare complet, certificatul de conformitate și Car-Pass-ul.</strong> Apoi o conduci cu numere temporare și asigurare sau o trimiți pe platformă, iar în România mergi la RAR și la înmatriculări.</p>
+<p>Cele două țări sunt vecine, dar au reguli diferite. Mai jos le găsești separat, cu linkuri către instituțiile oficiale. Procedurile și taxele se pot schimba, așa că verifică pagina oficială înainte să plătești mașina.</p>`,
+    body: `
+<h2>Olanda sau Belgia: ce diferă la acte?</h2>
+<div class="tbl"><table>
+<thead><tr><th></th><th>Olanda</th><th>Belgia</th></tr></thead>
+<tbody>
+<tr><td>Instituția</td><td>RDW</td><td>DIV, serviciul de înmatriculări din ministerul mobilității</td></tr>
+<tr><td>Actul mașinii</td><td>Kentekencard (un card) sau, la unele mașini, certificatul pe hârtie, partea 1B</td><td>Certificat de înmatriculare din două părți</td></tr>
+<tr><td>Actul pentru export</td><td>Certificatul de export (kentekenbewijs deel II)</td><td>Placa X, dacă mașina pleacă pe roți</td></tr>
+<tr><td>Numere pentru drum</td><td>Numărul existent, scris cu negru pe plăci albe</td><td>Placa temporară X, valabilă de regulă 30 de zile</td></tr>
+<tr><td>Kilometrajul</td><td>Date despre mașină în evidența RDW</td><td>Car-Pass, obligatoriu la vânzarea către o persoană fizică</td></tr>
+</tbody>
+</table></div>
+
+<h2>Ce acte îți trebuie pentru o mașină din Olanda?</h2>
+<p>O mașină olandeză se scoate din evidență la un ghișeu RDW, la o stație de inspecție RDW sau la o firmă de export autorizată de RDW. Nu e nevoie de programare. Potrivit RDW, la ghișeu se prezintă:</p>
+<ul>
+<li>un act de identitate valabil;</li>
+<li>cardul de înmatriculare împreună cu codul lui („tenaamstellingscode”) sau partea 1B împreună cu certificatul de transfer;</li>
+<li>plăcuțele de înmatriculare, care se predau.</li>
+</ul>
+<p>După ce se plătește taxa, primești trei lucruri: dovada că înregistrarea s-a încheiat, cardul cu un colț tăiat (sau partea 1B) și <strong>certificatul de export</strong>. RDW precizează că ai nevoie de certificatul de export împreună cu cardul ca să înmatriculezi mașina în altă țară. Colțul tăiat e deci normal, nu e un card deteriorat.</p>
+<p>Două sfaturi care te scutesc de drumuri:</p>
+<ul>
+<li><strong>Exportul să fie făcut pe numele tău.</strong> RDW recomandă ca mașina să fie exportată pe numele cumpărătorului, pentru că datele lui apar pe certificatul de export. Dacă merge altcineva la ghișeu în locul tău, pe certificat apare numele acelei persoane. Întreabă dinainte la înmatriculări dacă asta e o problemă.</li>
+<li><strong>Actul pierdut se înlocuiește înainte de export.</strong> Dacă vânzătorul nu găsește cardul, trebuie să ceară unul nou. După export nu se mai poate.</li>
+</ul>
+<p>Mai există o notificare online, pentru mașini ajunse deja în străinătate. Prin ea mașina e scoasă din evidență, dar <strong>nu primești certificat de export</strong>. Dacă vânzătorul îți propune varianta asta, lămurește întâi ce acte îți cer autoritățile din România.</p>
+
+<h2>Cum funcționează numerele de export din Olanda?</h2>
+<p>Numărul de export olandez e chiar numărul pe care îl avea mașina, dar scris cu negru pe plăci albe. După radierea pentru export, mașina mai poate circula 14 zile pe drumurile publice din Olanda. Un autoturism trebuie să aibă în acest timp asigurare și inspecție tehnică (APK) valabilă.</p>
+<p>Atenție la un detaliu: RDW vorbește despre drumurile <strong>din Olanda</strong>. Pentru Germania, Austria și Ungaria, întreabă asigurătorul dacă polița acoperă tot traseul până în România și pentru câte zile. Dacă răspunsul nu e clar, nu porni la drum.</p>
+
+<h2>Ce acte îți trebuie pentru o mașină din Belgia?</h2>
+<p>Când vânzătorul e belgian și tu ești o persoană fizică din străinătate, Car-Pass, organizația care ține evidența kilometrajului, spune că trebuie să primești:</p>
+<ul>
+<li><strong>Car-Pass-ul</strong>, cu istoricul kilometrajului;</li>
+<li><strong>certificatul de înmatriculare</strong>, cu ambele părți;</li>
+<li><strong>certificatul de conformitate (COC)</strong>;</li>
+<li><strong>contractul de vânzare</strong>, semnat de amândoi.</li>
+</ul>
+<p>Verifică să ai ambele părți ale certificatului. Portalul Your Europe spune că, la înmatricularea în altă țară din UE, predai certificatul original, iar dacă are două părți, le predai pe amândouă.</p>
+
+<h2>Ce este Car-Pass și cum îl verifici?</h2>
+<p>Car-Pass e un document cerut de lege în Belgia, care arată kilometrii înregistrați de-a lungul timpului la service-uri și la inspecțiile tehnice. E valabil două luni de la emitere. Îl verifici așa:</p>
+<ol>
+<li>compari seria de șasiu (VIN) de pe document cu cea de pe mașină;</li>
+<li>te uiți dacă numărul de kilometri crește firesc de la o dată la alta;</li>
+<li>scanezi codul QR și compari datele de pe ecran cu cele de pe hârtie;</li>
+<li>verifici dacă apar rechemări în service nerezolvate.</li>
+</ol>
+<p>Dacă datele nu se potrivesc sau codul dă eroare, documentul poate fi fals ori expirat. Nu plăti până nu te lămurești.</p>
+
+<h2>Ce sunt numerele roșii din Belgia și ce e placa X?</h2>
+<p>Românii spun „numere roșii” la orice numere provizorii. În Belgia, pentru o mașină cumpărată ca să fie scoasă din țară, varianta oficială e <strong>placa X</strong>. O pot cere și persoanele care locuiesc în străinătate și au cumpărat mașina în Belgia pentru export. E valabilă de regulă 30 de zile.</p>
+<p>Cererea se depune la ghișeul DIV din Bruxelles, cu acte originale. Pentru o mașină rulată, ministerul belgian cere:</p>
+<ul>
+<li>dovada asigurării (cartea verde);</li>
+<li>ultimul certificat de înmatriculare;</li>
+<li>factura sau contractul de vânzare;</li>
+<li>dovada inspecției tehnice valabile;</li>
+<li>pașaportul sau cartea de identitate și, dacă pe act nu apare adresa, o dovadă recentă a domiciliului.</li>
+</ul>
+<p>Adresa, programul și taxa le verifici pe site-ul ministerului înainte să mergi, mai ales dacă vii special pentru asta.</p>
+
+<h2>O aduci pe roți sau pe platformă?</h2>
+<div class="tbl"><table>
+<thead><tr><th>Ce ai de rezolvat</th><th>O conduci tu</th><th>Vine pe platformă</th></tr></thead>
+<tbody>
+<tr><td>Drumul până la vânzător</td><td>Mergi tu până acolo</td><td>Nu e nevoie, dacă ai verificat deja mașina</td></tr>
+<tr><td>Numere temporare și asigurare pentru drum</td><td>Da</td><td>Mașina nu rulează pe drum</td></tr>
+<tr><td>Viniete, taxe de drum, carburant, cazare</td><td>Le plătești separat</td><td>Afli un preț pentru transport</td></tr>
+<tr><td>Kilometri în plus</td><td>Tot traseul până acasă</td><td>Nu adună kilometri</td></tr>
+<tr><td>Actele de la vânzător</td><td>Le iei tu</td><td>Stabiliți dinainte cine le predă și cui</td></tr>
+</tbody>
+</table></div>
+<p>Condusul are sens dacă vrei oricum să vezi mașina la fața locului și ai timp de un drum lung. Platforma e mai comodă când nu poți lipsi de la muncă, când mașina nu are inspecție valabilă sau când nu vrei s-o testezi prima dată pe tot traseul. Am comparat variantele și în ghidul <a href="/blog/transport-auto-platforma-vs-condus">platformă sau condus</a>.</p>
+<p>Platforma rezolvă drumul, nu și actele. Exportul olandez și documentele belgiene trebuie să fie în regulă și atunci când mașina nu merge pe roțile ei.</p>
+
+<h2>Ce verifici înainte să plătești?</h2>
+<ul>
+<li>VIN-ul e același pe mașină, în certificat și în contract;</li>
+<li>vânzătorul e persoana trecută în acte sau are dreptul să vândă mașina;</li>
+<li>la o mașină olandeză, cauți numărul în verificarea RDW („kentekencheck”), unde vezi până când e valabilă inspecția APK;</li>
+<li>la o mașină belgiană, ceri Car-Pass-ul înainte de plată, nu după;</li>
+<li>întrebi de certificatul de conformitate, util la RAR;</li>
+<li>scrieți în contract prețul, data, datele ambelor părți și VIN-ul.</li>
+</ul>
+<p>Dacă nu poți merge personal, trimite pe cineva de încredere sau cere o verificare la un service din zonă. Punctele de control sunt aceleași ca în ghidul de <a href="/blog/verificare-masina-second-hand-germania">verificare a unei mașini second-hand</a>.</p>
+
+<h2>Plătești TVA pentru o mașină din Olanda sau Belgia?</h2>
+<p>Între țările UE nu există taxe vamale. La TVA contează dacă mașina e „nouă” în sens fiscal, adică are cel mult 6.000 km <strong>sau</strong> a fost livrată în cel mult 6 luni de la prima înmatriculare. Potrivit Your Europe:</p>
+<ul>
+<li>pentru o mașină <strong>nouă</strong>, TVA-ul se plătește în țara în care o înmatriculezi, deci în România, chiar dacă o cumperi de la o persoană fizică;</li>
+<li>pentru o mașină <strong>rulată</strong>, cumpărată de la o <strong>persoană fizică</strong>, nu plătești TVA;</li>
+<li>pentru o mașină rulată de la un <strong>dealer</strong>, TVA-ul poate să apară sau nu separat pe factură. Întreabă ce regim se aplică înainte să semnezi.</li>
+</ul>
+<p>Verifică atent mașinile aproape noi: una cu 5.000 km, dar veche de un an, intră tot la categoria „nouă”.</p>
+
+<h2>Ce acte cere RAR pentru o mașină din Olanda sau Belgia?</h2>
+<p>Pentru o mașină înmatriculată ultima dată în UE și aflată la prima înmatriculare în România, RAR face verificarea tehnică, certifică autenticitatea și eliberează cartea de identitate a vehiculului (CIV). Pe site-ul RAR sunt cerute:</p>
+<ul>
+<li>actul de identitate al solicitantului;</li>
+<li>cererea, completată de mână și semnată în fața angajatului RAR;</li>
+<li>documentul de înmatriculare din țara de origine;</li>
+<li>documentul de achiziție (factură sau contract), în original sau într-o copie cu toate datele lizibile;</li>
+<li>certificatul de conformitate, obligatoriu la mașinile măsurate după procedura WLTP, de regulă cele fabricate după 31 august 2018.</li>
+</ul>
+<p>E nevoie de programare. Poți merge tu sau un împuternicit legal, iar RAR trimite documentul de achiziție către ANAF în format digital. Detalii găsești în ghidul despre <a href="/blog/rar-omologare-masina-import">omologarea RAR</a>. Urmează RCA-ul, taxele și dosarul de înmatriculare, explicate în articolul despre <a href="/blog/inmatriculare-masina-adusa-din-germania">înmatricularea unei mașini aduse din Germania</a>. Partea din România e asemănătoare, diferă actele străine.</p>
+
+<h2>Surse</h2>
+<ul>
+<li>${SRC("https://www.rdw.nl/en/import-export-transit/exporting-a-vehicle", "RDW: exportul unui vehicul din Olanda")}</li>
+<li>${SRC("https://www.rdw.nl/apk/over-de-apk", "RDW: despre inspecția APK și verificarea după număr")}</li>
+<li>${SRC("https://mobilit.belgium.be/en/road/registration-and-deregistration/export-vehicle-transit", "Ministerul belgian al mobilității: placa X pentru export")}</li>
+<li>${SRC("https://www.car-pass.be/en/blog/documents-needed-to-sell-your-car", "Car-Pass: actele necesare la vânzarea unei mașini în Belgia")}</li>
+<li>${SRC("https://www.car-pass.be/en/about-car-pass/what-is-a-car-pass", "Car-Pass: ce conține documentul")}</li>
+<li>${SRC("https://europa.eu/youreurope/citizens/vehicles/cars/vat-buying-selling-cars/index_ro.htm", "Your Europe: TVA la cumpărarea unei mașini din altă țară UE")}</li>
+<li>${SRC("https://europa.eu/youreurope/citizens/vehicles/registration/formalities/index_ro.htm", "Your Europe: documente pentru înmatriculare")}</li>
+<li>${SRC("https://www.rarom.ro/?p=657", "RAR: eliberarea CIV pentru vehicule înmatriculate în UE")}</li>
+</ul>
+
+<h2>Ai găsit mașina? Îți spunem cum o aducem</h2>
+<p>O preluăm de la vânzător sau de la dealer, din Olanda ori din Belgia, o ancorăm pe platforma dublă axă și o aducem la adresa ta, cu acoperire CMR conform condițiilor transportului. Sună la <a href="tel:+40790752888">0790 752 888</a> sau scrie-ne pe <a href="https://wa.me/40790752888">WhatsApp la 0790 752 888</a> și spune-ne adresa vânzătorului, marca și modelul, dacă mașina pornește și unde o vrei livrată. Prețul și ora de preluare se stabilesc la telefon sau pe WhatsApp. Vezi și pagina de <a href="/transport-auto-platforma">transport auto pe platformă</a> sau <a href="/blog/cat-costa-transport-auto-platforma">ce influențează prețul</a>.</p>`,
+    faq: [
+      ["Ce acte primesc la o mașină exportată din Olanda?", "Dovada că înregistrarea s-a încheiat, cardul de înmatriculare cu un colț tăiat (sau partea 1B) și certificatul de export, numit kentekenbewijs deel II. Cardul și certificatul de export îți trebuie la înmatricularea în altă țară."],
+      ["Cât sunt valabile numerele de export din Olanda?", "După radierea pentru export, mașina mai poate circula 14 zile pe drumurile publice din Olanda. Un autoturism trebuie să aibă asigurare și inspecție APK valabilă. Pentru celelalte țări de pe traseu, întreabă asigurătorul."],
+      ["Cât e valabilă placa X din Belgia?", "De regulă 30 de zile. Se cere la ghișeul DIV din Bruxelles, cu acte originale, inclusiv dovada asigurării și a inspecției tehnice valabile pentru o mașină rulată."],
+      ["Este obligatoriu Car-Pass-ul dacă sunt din România?", "Da, la vânzarea unei mașini rulate din Belgia către o persoană fizică, inclusiv din străinătate, vânzătorul trebuie să predea Car-Pass-ul. Excepția e vânzarea către un dealer sau un service."],
+      ["Îmi trebuie numere temporare dacă mașina vine pe platformă?", "Pe platformă mașina nu rulează pe drum. Actele de export și documentele de la vânzător rămân însă necesare pentru RAR și înmatriculare."],
+      ["Cât costă transportul pe platformă din Olanda sau Belgia?", "Depinde de adresa de preluare, de adresa de livrare și de mașină. Prețul îl afli la telefon sau pe WhatsApp, la 0790 752 888, înainte de preluare."],
+    ],
+  },
 ];
