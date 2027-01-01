@@ -40,8 +40,8 @@
   "lastmod": "2026-12-27"
  },
  "https://www.brotransport.ro/blog": {
-  "hash": "b6f73e2892a90bf4",
-  "lastmod": "2026-12-31"
+  "hash": "ed3f91c6eadf8f1a",
+  "lastmod": "2027-01-01"
  },
  "https://www.brotransport.ro/blog/cat-costa-transport-persoane-romania-germania": {
   "hash": "8454a65d87c326f5",
@@ -338,5 +338,9 @@
  "https://www.brotransport.ro/blog/cum-aduci-masina-din-olanda-belgia": {
   "hash": "127438181d67d222",
   "lastmod": "2026-12-31"
+ },
+ "https://www.brotransport.ro/blog/masina-mica-vs-microbuz-germania": {
+  "hash": "14feae40d2e1f6d2",
+  "lastmod": "2027-01-01"
  }
 }

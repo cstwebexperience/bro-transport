@@ -229,4 +229,124 @@ export default [
       ["Cât costă transportul pe platformă din Olanda sau Belgia?", "Depinde de adresa de preluare, de adresa de livrare și de mașină. Prețul îl afli la telefon sau pe WhatsApp, la 0790 752 888, înainte de preluare."],
     ],
   },
+
+  {
+    n: 75, published: true, date: "2027-01-01", group: "Prețuri și comparații", main: "DE",
+    slug: "masina-mica-vs-microbuz-germania",
+    title: "Transport Germania: mașină mică sau microbuz 8+1?",
+    desc: "Mergi în Germania cu mașina mică sau cu microbuzul de 8+1 locuri? Compară locul, bagajele, opririle și prețul și vezi ce să întrebi la rezervare.",
+    h1: "Transport persoane în Germania: mașină mică sau microbuz 8+1?",
+    cardText: "Locuri, bagaje, opriri și preț, comparate cinstit, plus ce întrebi înainte să rezervi.",
+    ...IMG.sharan,
+    imgAlt: "Volkswagen Sharan BRO cu 7 locuri și remorcă acoperită pentru bagaje, pentru drumul spre Germania",
+    related: ["microbuz-vs-autocar-germania", "cat-costa-transport-persoane-romania-germania"],
+    intro: `
+<p><strong>Mașina mică are mai puțini pasageri, deci de obicei și mai puține opriri la adrese. Microbuzul de 8+1 locuri e mai potrivit când ai bagaje multe, mergi în grup sau vrei mai mult loc.</strong> La preț nu există o regulă: depinde de traseu, de dată și de câți sunteți. Întreabă mereu ce mașină vine și câți oameni urcă în ea.</p>
+<p>Mulți români caută „transport persoane Germania – România cu mașina mică” pentru că se gândesc la un drum mai rapid și mai liniștit. Uneori chiar așa e. Mai jos vezi când merită și când te simți mai bine în microbuz.</p>`,
+    body: `
+<h2>Ce înseamnă transport cu mașina mică?</h2>
+<p>În anunțuri, „mașina mică” e de obicei un autoturism obișnuit, cu patru sau cinci locuri, cu tot cu șofer. Unii numesc la fel și un monovolum de șapte locuri. Expresia nu are o definiție fixă, așa că cere modelul mașinii și numărul de pasageri.</p>
+<p>„8+1” înseamnă opt locuri pentru pasageri și unul pentru șofer. Este și limita pentru permisul de categoria B: potrivit directivei europene privind permisele, categoria B acoperă vehicule de cel mult 3.500 kg, construite pentru maximum opt pasageri în afara șoferului. Un vehicul cu mai multe locuri intră la altă categorie de permis.</p>
+<p>La BRO avem trei modele, iar cel mai mic are șapte locuri. <strong>Nu avem autoturisme de patru locuri</strong>, și e corect să știi asta de la început:</p>
+<ul>
+<li><strong>Volkswagen Sharan</strong>: 7 locuri, cu remorcă acoperită cu prelată;</li>
+<li><strong>Renault Trafic</strong>: 8+1 locuri, cu aer condiționat, și în varianta cu remorcă pentru bagaje și colete;</li>
+<li><strong>Renault Master</strong>: 8+1 locuri, cu pat pentru dormit, Webasto și aer condiționat.</li>
+</ul>
+
+<h2>Mașină mică sau microbuz: care e diferența?</h2>
+<div class="tbl"><table>
+<thead><tr><th>Criteriu</th><th>Mașină mică</th><th>Microbuz 8+1</th></tr></thead>
+<tbody>
+<tr><td>Pasageri</td><td>Puțini, de regulă 3–4</td><td>Cel mult 8</td></tr>
+<tr><td>Opriri pentru preluări și lăsări</td><td>De obicei mai puține</td><td>Mai multe, dacă pasagerii merg la adrese diferite</td></tr>
+<tr><td>Bagaje</td><td>Un portbagaj împărțit între toți</td><td>Portbagaj și, la unele curse, remorcă</td></tr>
+<tr><td>Loc pentru picioare</td><td>Depinde de model; locul din mijloc, în spate, e cel mai strâmt</td><td>De obicei mai mult loc, depinde de rând</td></tr>
+<tr><td>Odihnă</td><td>Dormi pe scaun</td><td>Dormi pe scaun; în Renault Master avem și pat</td></tr>
+<tr><td>Grup sau familie mare</td><td>S-ar putea să aveți nevoie de două mașini</td><td>Mergeți împreună</td></tr>
+<tr><td>Atmosferă</td><td>Mai intimă, cu puțini oameni</td><td>Mai mulți oameni, deci și mai multă mișcare</td></tr>
+</tbody>
+</table></div>
+
+<h2>Ajungi mai repede cu mașina mică?</h2>
+<p>Se poate, dar diferența o fac mai ales adresele. Dacă sunt trei pasageri și toți merg în același oraș, drumul are puține ocoluri. Dacă cei trei merg în trei landuri diferite, avantajul dispare.</p>
+<p>Un microbuz plin cu oameni care merg în aceeași zonă poate să aibă mai puține ocoluri decât o mașină mică cu adrese împrăștiate. De aceea, la telefon, întrebarea utilă e „câte opriri sunt înaintea mea și în ce zone?”.</p>
+<p>Traficul, lucrările și pauzele contează la fel pentru amândouă. Un șofer are nevoie de odihnă indiferent ce conduce, iar o promisiune de genul „nu oprim deloc” ar trebui să te pună pe gânduri. Ce influențează timpul pe drum am explicat în ghidul despre <a href="/blog/cat-dureaza-drumul-romania-germania">cât durează drumul România – Germania</a>.</p>
+
+<h2>Câte bagaje încap?</h2>
+<p>Aici se vede cel mai ușor diferența. Într-un autoturism cu toate locurile ocupate, portbagajul se împarte la toți. Dacă fiecare vine cu o valiză mare și o sacoșă cu mâncare de acasă, locul se termină repede.</p>
+<p>La microbuz ai portbagaj și, la unele curse, o remorcă. Asta contează dacă:</p>
+<ul>
+<li>te muți la muncă pentru câteva luni și iei haine pentru două anotimpuri;</li>
+<li>duci un cărucior, o bicicletă sau o cutie mare;</li>
+<li>te întorci acasă cu cadouri și cumpărături.</li>
+</ul>
+<p>Orice mașină ai alege, spune la rezervare câte bagaje ai și cât de mari sunt. O poză pe WhatsApp lămurește lucrurile mai repede decât o descriere. Pune separat, într-o geantă mică, actele, medicamentele și încărcătorul. Mai multe detalii găsești în articolul despre <a href="/blog/bagaje-permise-transport-persoane">bagajele la transportul de persoane</a>.</p>
+
+<h2>E mai scump cu mașina mică decât cu microbuzul?</h2>
+<p>Gândește-te la costul drumului. Carburantul, taxele de drum și munca șoferului se împart la câți pasageri sunt. Într-o mașină mică se împart la puțini, iar în microbuz la mai mulți, deși și cheltuielile microbuzului sunt mai mari. De aici nu iese singur un preț: fiecare firmă calculează altfel.</p>
+<p>Ca să compari corect, cere același lucru de la amândoi:</p>
+<ol>
+<li>aceeași zi și aceleași adrese, la plecare și la sosire;</li>
+<li>același număr de persoane și aceleași bagaje;</li>
+<li>prețul final, cu tot ce plătești până la ușă;</li>
+<li>dacă e prețul unui loc sau al întregii mașini.</li>
+</ol>
+<p>Ultimul punct produce cele mai multe confuzii. „Mașina mică doar pentru tine” și „un loc într-o mașină mică” sunt două servicii diferite. La BRO, prețul și ora de preluare se stabilesc la telefon sau pe WhatsApp, iar la grupuri prețul pe persoană e mai mic. Vezi și <a href="/blog/cat-costa-transport-persoane-romania-germania">ce influențează prețul spre Germania</a>.</p>
+
+<h2>Ce alegi dacă mergi cu copii?</h2>
+<p>Contează mai întâi scaunul copilului, apoi mărimea mașinii. În Germania, copiii sub 12 ani care au mai puțin de 150 cm trebuie transportați, ca regulă, într-un sistem de fixare potrivit pentru ei, pe locurile prevăzute cu centură. Legea are câteva excepții, de exemplu pentru autobuzele de peste 3,5 tone, dar nu te baza pe ele la un drum lung.</p>
+<p>Un scaun auto ocupă un loc întreg și se montează mai greu între doi adulți. Spune la rezervare vârsta și înălțimea copilului și stabiliți cine aduce scaunul. Dacă sunteți o familie cu doi copii, cărucior și bagaje, microbuzul sau un monovolum cu remorcă vă lasă mai mult loc. Pentru restul pregătirilor ai ghidul despre <a href="/blog/calatorie-cu-copii-in-microbuz">drumul lung cu copiii în microbuz</a>.</p>
+
+<h2>Porți centura și în microbuz?</h2>
+<p>Da. Portalul oficial Your Europe precizează că în UE centura se folosește în toate vehiculele, inclusiv în autocare și microbuze. În Germania, regula e scrisă în codul rutier (StVO, articolul 21a). O porți și noaptea, când dormi pe scaun, chiar dacă stai în spate.</p>
+
+<h2>Când alegi mașina mică și când microbuzul?</h2>
+<p><strong>Mașina mică</strong> ți se potrivește dacă:</p>
+<ul>
+<li>călătorești singur sau în doi, cu bagaj puțin;</li>
+<li>te deranjează zgomotul și vrei cât mai puțini oameni în jur;</li>
+<li>ceilalți pasageri merg în aceeași zonă cu tine.</li>
+</ul>
+<p><strong>Microbuzul</strong> ți se potrivește dacă:</p>
+<ul>
+<li>ai bagaje multe sau voluminoase;</li>
+<li>pleci cu familia, cu prietenii sau cu o echipă de muncă;</li>
+<li>vrei mai mult loc pentru picioare pe un drum lung;</li>
+<li>vrei să trimiți și un colet cu aceeași cursă.</li>
+</ul>
+<p>Dacă eziți între microbuz și alte variante, am comparat separat <a href="/blog/microbuz-vs-autocar-germania">microbuzul cu autocarul</a> și <a href="/blog/microbuz-vs-avion-germania">microbuzul cu avionul</a>.</p>
+
+<h2>Ce întrebi înainte să rezervi?</h2>
+<p>Întrebările sunt aceleași, oricare ar fi mașina:</p>
+<ol>
+<li>Ce model vine și câte locuri are?</li>
+<li>Câți pasageri vor fi la cursa mea?</li>
+<li>Mă luați de acasă și mă lăsați la adresă sau ne întâlnim undeva?</li>
+<li>Schimb mașina pe drum?</li>
+<li>Câte bagaje sunt incluse în preț?</li>
+<li>Cine conduce și cum se fac pauzele?</li>
+<li>Cum se numește firma și mașina e a ei?</li>
+<li>Care e prețul final și când plătesc?</li>
+</ol>
+<p>Cere răspunsurile în scris, pe WhatsApp. Ai la îndemână ce s-a stabilit și eviți discuțiile la plecare. Dacă cineva ocolește întrebarea despre mașină sau despre numărul de pasageri, mai sună și în altă parte.</p>
+
+<h2>Surse</h2>
+<ul>
+<li>${SRC("https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=uriserv:l24141", "EUR-Lex: categoriile permisului de conducere în UE (rezumat)")}</li>
+<li>${SRC("https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/index_ro.htm", "Your Europe: regulile de circulație și siguranța rutieră")}</li>
+<li>${SRC("https://www.gesetze-im-internet.de/stvo_2013/__21.html", "Codul rutier german, StVO § 21: transportul persoanelor și al copiilor (în germană)")}</li>
+<li>${SRC("https://www.gesetze-im-internet.de/stvo_2013/__21a.html", "Codul rutier german, StVO § 21a: centura de siguranță (în germană)")}</li>
+</ul>
+
+<h2>Vrei să știi ce mașină vine la cursa ta?</h2>
+<p>Sună la <a href="tel:+40790752888">0790 752 888</a> sau scrie-ne pe <a href="https://wa.me/40790752888">WhatsApp la 0790 752 888</a>. Spune-ne de unde pleci, unde mergi, în ce zi, câți sunteți și câte bagaje aveți. Îți spunem cu ce mașină mergem, dacă avem loc, cât costă și cam la ce oră trecem pe la tine. Cum decurge drumul vezi pe pagina de <a href="/transport-persoane-romania-germania">transport persoane România – Germania</a>.</p>`,
+    faq: [
+      ["Aveți transport în Germania cu mașina mică?", "Nu avem autoturisme de patru locuri. Cea mai mică mașină a noastră este un Volkswagen Sharan cu 7 locuri și remorcă acoperită. Avem și Renault Trafic și Renault Master, de 8+1 locuri. Întreabă la 0790 752 888 ce mașină merge în ziua ta."],
+      ["Ce înseamnă microbuz 8+1?", "Opt locuri pentru pasageri și unul pentru șofer. Este numărul maxim de locuri pentru un vehicul condus cu permis de categoria B în Uniunea Europeană."],
+      ["E mai rapid drumul cu mașina mică?", "Poate fi, dacă sunt puțini pasageri și merg în aceeași zonă. Dacă adresele sunt împrăștiate, diferența scade. Întreabă câte opriri sunt înaintea adresei tale."],
+      ["E mai ieftin cu microbuzul decât cu mașina mică?", "Nu există o regulă. Compară prețul final pentru aceeași zi, aceleași adrese și aceleași bagaje și verifică dacă e prețul unui loc sau al întregii mașini."],
+      ["Copilul are nevoie de scaun auto pe drumul spre Germania?", "În Germania, copiii sub 12 ani și sub 150 cm au nevoie, ca regulă, de un sistem de fixare potrivit. Spune la rezervare vârsta și înălțimea copilului, ca să stabilim cine aduce scaunul."],
+    ],
+  },
 ];
