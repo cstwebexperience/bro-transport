@@ -40,8 +40,8 @@
   "lastmod": "2026-12-27"
  },
  "https://www.brotransport.ro/blog": {
-  "hash": "ed3f91c6eadf8f1a",
-  "lastmod": "2027-01-01"
+  "hash": "5d1a5f3d265c3798",
+  "lastmod": "2027-01-02"
  },
  "https://www.brotransport.ro/blog/cat-costa-transport-persoane-romania-germania": {
   "hash": "8454a65d87c326f5",
@@ -342,5 +342,9 @@
  "https://www.brotransport.ro/blog/masina-mica-vs-microbuz-germania": {
   "hash": "14feae40d2e1f6d2",
   "lastmod": "2027-01-01"
+ },
+ "https://www.brotransport.ro/blog/munca-sezoniera-germania-ghid": {
+  "hash": "6c213575b9eaea5c",
+  "lastmod": "2027-01-02"
  }
 }

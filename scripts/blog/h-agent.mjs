@@ -349,4 +349,127 @@ export default [
       ["Copilul are nevoie de scaun auto pe drumul spre Germania?", "În Germania, copiii sub 12 ani și sub 150 cm au nevoie, ca regulă, de un sistem de fixare potrivit. Spune la rezervare vârsta și înălțimea copilului, ca să stabilim cine aduce scaunul."],
     ],
   },
+  {
+    n: 76, published: true, date: "2027-01-02", group: "Viață în străinătate", main: "DE",
+    slug: "munca-sezoniera-germania-ghid",
+    title: "Muncă sezonieră în Germania: contract, asigurare, acte",
+    desc: "Pleci la cules în Germania? Salariul minim din 2027, regula celor 90 de zile, chestionarul de asigurare, contractul, cazarea și actele de luat.",
+    h1: "Muncă sezonieră în Germania: contract, asigurare și acte",
+    cardText: "Salariul minim din 2027, regula celor 90 de zile, chestionarul și ce verifici în contract.",
+    ...IMG.traficRemorca,
+    imgAlt: "Renault Trafic BRO cu remorcă pentru bagaje, pentru drumul la muncă sezonieră în Germania",
+    related: ["munca-in-germania-ghid-romani", "card-european-sanatate-cest"],
+    intro: `
+<p><strong>Ca român, poți lucra sezonier în Germania fără permis de muncă. Ai dreptul la salariul minim german, 14,60 euro brut pe oră din 1 ianuarie 2027. Înainte de plecare, cere condițiile în scris, lămurește asigurarea medicală și pregătește formularul A1 sau chestionarul pentru sezonieri, actul de identitate și cardul european de sănătate.</strong></p>
+<p>Ghidul de mai jos e pentru munca în agricultură: cules de sparanghel, căpșuni, legume, mere sau struguri. Regulile vin din fișele Agenției Federale pentru Ocuparea Forței de Muncă (Bundesagentur für Arbeit) și din legile germane, cu linkuri la final.</p>`,
+    body: `
+<h2>Ce salariu ai la munca sezonieră în Germania?</h2>
+<p>Salariul minim legal a crescut la <strong>14,60 euro brut pe oră</strong> de la 1 ianuarie 2027. În 2026 era 13,90 euro. Se aplică și lucrătorilor agricoli sezonieri, indiferent de cetățenie sau de țara în care locuiesc.</p>
+<p>La cules poți fi plătit și „la bucată”, după kilograme sau lăzi. E permis, dar cu o condiție: ce câștigi nu poate coborî sub salariul minim pentru orele lucrate. Dacă ai muncit 8 ore plătite, înseamnă cel puțin 116,80 euro brut, chiar dacă recolta a fost slabă.</p>
+<p>„Brut” înseamnă înainte de rețineri. Din sumă se pot scădea impozitul, contribuțiile sociale, dacă le datorezi, și cazarea sau masa, dacă scrie în contract. Întreabă de la început cât estimează angajatorul că îți rămâne în mână.</p>
+
+<h2>Ce trebuie să scrie în contractul sezonier?</h2>
+<p>În Germania, o înțelegere la telefon sau pe e-mail poate fi deja un contract valabil. Angajatorul are însă obligația să îți dea condițiile principale și în scris. Cere-le înainte să pleci de acasă și verifică să apară:</p>
+<ul>
+<li>numele și adresa ta și ale angajatorului;</li>
+<li>data de început și durata: o dată fixă sau perioada recoltei;</li>
+<li>locul de muncă și ce vei face;</li>
+<li>salariul, sporurile și data plății;</li>
+<li>programul de lucru;</li>
+<li>zilele de concediu;</li>
+<li>termenul de încetare a contractului;</li>
+<li>costul cazării și al mesei, dacă se rețin din salariu.</li>
+</ul>
+<p>Nu semna ceva ce nu înțelegi. Agenția germană recomandă să spui că aduci contractul semnat după ce l-ai dat la tradus. Păstrează un exemplar semnat de ambele părți.</p>
+
+<h2>Ce înseamnă regula celor 90 de zile?</h2>
+<p>Munca de scurtă durată poate fi scutită de contribuții sociale în Germania. Din 2026, limita pentru fermele agricole este mai mare decât în alte domenii:</p>
+<table>
+<thead><tr><th>Unde lucrezi</th><th>Limita într-un an calendaristic</th></tr></thead>
+<tbody>
+<tr><td>Fermă sau altă unitate agricolă</td><td>15 săptămâni sau 90 de zile lucrătoare</td></tr>
+<tr><td>Alte domenii</td><td>3 luni sau 70 de zile lucrătoare</td></tr>
+</tbody>
+</table>
+<p>Limita nu îți interzice să lucrezi mai mult. Ea arată doar până când munca <em>poate</em> fi scutită de contribuții. Perioadele de muncă de scurtă durată din același an se adună, așa că spune-i angajatorului dacă ai mai lucrat în Germania în acel an.</p>
+<p>Nici sub limită scutirea nu e automată. Fișa pentru sezonieri spune că se plătesc contribuții, de exemplu, dacă ești înregistrat ca șomer în România sau dacă ți-ai luat concediu fără plată ca să lucrezi în Germania. Scutirea e gândită pentru cei care nu trăiesc din această muncă, cum sunt studenții, pensionarii sau persoanele casnice.</p>
+<p>Scutirea are și un revers: dacă nu se plătesc contribuții, nu se plătește nici pentru pensia germană. Întreabă clar în ce variantă ești angajat.</p>
+
+<h2>Ce este chestionarul pentru munca sezonieră în Germania?</h2>
+<p>Este formularul „Fragebogen zur Feststellung der Versicherungspflicht / Versicherungsfreiheit”. Cu el, angajatorul stabilește dacă trebuie plătite contribuții sociale pentru tine. Agenția Federală are o variantă PDF în germană și română, pe care o găsești la „Surse”.</p>
+<p>Îți cere datele personale și situația din România: dacă ești angajat, dacă ești în concediu plătit sau fără plată și ce ai mai lucrat. Dacă ai un loc de muncă acasă, există și o rubrică pe care o confirmă firma ta, cu ștampilă și semnătură. Rezolv-o înainte de plecare.</p>
+<p><strong>Completează doar ce e adevărat.</strong> Nu semna un chestionar completat de altcineva și nu bifa „casnic” sau „student” dacă nu ești. Pe baza răspunsurilor se stabilește asigurarea ta.</p>
+
+<h2>Când ai nevoie de formularul A1?</h2>
+<p>Dacă ești angajat în România sau agricultor independent și mergi la cules pentru o perioadă, poți rămâne asigurat în sistemul românesc. Dovada este documentul portabil A1. Informațiile și cererile sunt pe site-ul Casei Naționale de Pensii Publice. Cere-l înainte de drum și trimite-l angajatorului german. Dacă nu ai A1, completezi chestionarul de mai sus.</p>
+
+<h2>Cine îți plătește asigurarea medicală?</h2>
+<p>Depinde de situația ta:</p>
+<ul>
+<li><strong>Ai A1 din România:</strong> rămâi asigurat acasă și iei cu tine <a href="/blog/card-european-sanatate-cest">cardul european de sănătate</a>.</li>
+<li><strong>Se plătesc contribuții în Germania:</strong> ești asigurat în sistemul german. Cum funcționează, vezi în ghidul despre <a href="/blog/asigurare-medicala-germania-krankenkasse">Krankenkasse</a>.</li>
+<li><strong>Ești scutit de contribuții și nu ai altă asigurare valabilă:</strong> angajatorul încheie o asigurare privată pentru lucrători la recoltă.</li>
+</ul>
+<p>În ultimul caz, fișa din ianuarie 2026 spune că angajatorul suportă costul și nu îl poate scădea din salariul tău. Pe site, aceeași agenție te sfătuiește să lămurești înainte cine plătește. Cere deci răspunsul în scris, împreună cu dovada asigurării.</p>
+<p>Pentru accidentele de muncă ești acoperit de asigurarea legală, pe cheltuiala angajatorului.</p>
+
+<h2>Câte ore lucrezi pe zi și ce pauze ai?</h2>
+<ul>
+<li>Durata medie este de 8 ore pe zi. Poate crește temporar la 10 ore și, în anumite cazuri, la 12.</li>
+<li>La 6–9 ore de muncă ai 30 de minute de pauză, iar la peste 9 ore ai 45 de minute. Pauzele nu se plătesc.</li>
+<li>Drumul între două câmpuri e timp de lucru. Drumul de la cazare la câmp, de regulă, nu.</li>
+<li>Pentru duminici și sărbători legale primești zile de odihnă în următoarele 8 săptămâni.</li>
+<li>Ai cel puțin 2 zile de concediu pentru fiecare lună completă lucrată. Pot fi plătite la finalul contractului.</li>
+</ul>
+<p>Notează în fiecare seară ora de început, ora de sfârșit și pauzele. Dacă lucrezi la bucată, scrie și cantitatea. Cu notițele tale verifici fluturașul de salariu.</p>
+
+<h2>Cum e cu cazarea și masa?</h2>
+<p>Costul trebuie să fie clar într-un contract. Dacă se reține din salariu, suma trebuie să apară și pe fluturaș, iar ție trebuie să îți rămână destui bani de trai. Întreabă înainte câte persoane stau în cameră, dacă ai bucătărie, cât de departe e câmpul și cum ajungi la magazin.</p>
+
+<h2>Trebuie să faci Anmeldung dacă stai doar câteva luni?</h2>
+<p>Legea germană prevede o excepție pentru cine locuiește de obicei în străinătate și nu e înregistrat în Germania: obligația de înregistrare apare după trei luni. Dacă rămâi mai mult, citește <a href="/blog/anmeldung-germania-ghid">cum faci Anmeldung</a>. Dacă nu ești sigur, întreabă la primăria din localitate.</p>
+
+<h2>Unde găsești un loc de muncă sezonier?</h2>
+<p>Caută pe EURES, rețeaua europeană de locuri de muncă. În România, ofertele apar pe site-ul ANOFM, iar consilierul EURES de la agenția județeană îți dă detalii. Dacă găsești un anunț pe Facebook sau prin cunoscuți, verifică numele fermei, adresa și telefonul înainte să trimiți copii după acte. Semnele unei oferte false le găsești în ghidul despre <a href="/blog/munca-in-germania-ghid-romani">munca în Germania pentru români</a>.</p>
+
+<h2>Ce acte și ce lucruri iei cu tine?</h2>
+<ol>
+<li>cartea de identitate sau pașaportul, valabile pe toată perioada;</li>
+<li>contractul sau condițiile de muncă în scris;</li>
+<li>formularul A1 sau chestionarul completat;</li>
+<li>cardul european de sănătate, dacă ești asigurat în România;</li>
+<li>datele contului bancar în care vrei salariul;</li>
+<li>adresa exactă a fermei și telefonul persoanei care te așteaptă;</li>
+<li>medicamentele tale, haine de ploaie și încălțăminte rezistentă.</li>
+</ol>
+<p>Echipamentul de protecție necesar îl dă angajatorul, gratuit. Ține actele la tine, nu în bagajul mare, și fă-le poze. Lista completă pentru drum e în articolul despre <a href="/blog/acte-necesare-calatorie-germania">actele pentru Germania</a>.</p>
+
+<h2>Ce faci dacă nu ești plătit corect?</h2>
+<p>Strânge contractul, fluturașii și notițele cu orele. Cere explicații angajatorului, în scris. Poți scrie apoi echipei pentru sezonieri a Agenției Federale, la zav.saison@arbeitsagentur.de, sau poți cere sfat la „Faire Mobilität”, serviciul de consiliere al sindicatelor germane, care are site și în română. Dacă primești o concediere, cere ajutor imediat: nu ești obligat să o semnezi.</p>
+
+<h2>Surse</h2>
+<ul>
+<li>${SRC("https://www.arbeitsagentur.de/datei/wichtige-informationen-fuer-saisonarbeitskraefte-rumaenisch_ba054202.pdf", "Bundesagentur für Arbeit: informații pentru lucrători sezonieri, ianuarie 2026 (PDF, în română)")}</li>
+<li>${SRC("https://www.arbeitsagentur.de/datei/munca-sezoniera-in-germania_ba036390.pdf", "Bundesagentur für Arbeit: Muncă sezonieră în Germania (PDF, în română)")}</li>
+<li>${SRC("https://www.arbeitsagentur.de/datei/fragebogen-versicherungspflicht-saisonbeschaeftigung-ro-de_ba036695.pdf", "Bundesagentur für Arbeit: chestionarul pentru sezonieri (PDF, germană–română)")}</li>
+<li>${SRC("https://www.arbeitsagentur.de/arbeiten-in-deutschland/saisonarbeit-in-deutschland", "Bundesagentur für Arbeit: munca sezonieră, drepturi și reguli (în germană)")}</li>
+<li>${SRC("https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-2391010", "Guvernul german: salariul minim 2027 (în germană)")}</li>
+<li>${SRC("https://www.gesetze-im-internet.de/sgb_4/__8.html", "Codul social german, SGB IV § 8: limitele de 90 și 70 de zile (în germană)")}</li>
+<li>${SRC("https://www.gesetze-im-internet.de/bmg/__27.html", "Legea înregistrării, BMG § 27: excepția de trei luni (în germană)")}</li>
+<li>${SRC("https://www.cnpp.ro/documentul-portabil-a1", "CNPP: documentul portabil A1")}</li>
+<li>${SRC("https://www.anofm.ro/eures/", "ANOFM: EURES România")}</li>
+<li>${SRC("https://www.faire-mobilitaet.de/ro/", "Faire Mobilität: consiliere pentru lucrători (în română)")}</li>
+</ul>
+
+<h2>Cum ajungi la ferma din Germania?</h2>
+<p>Fermele sunt adesea în sate, departe de gară sau de aeroport. Noi te luăm de acasă și te lăsăm la adresa unde lucrezi, fără schimbări pe drum. Dacă plecați mai mulți, prețul pe persoană e mai mic, iar grupurile de peste 6 persoane primesc o masă gratuită. Sună la <a href="tel:+40790752888">0790 752 888</a> sau scrie-ne pe <a href="https://wa.me/40790752888">WhatsApp la 0790 752 888</a>. Spune-ne localitatea, ziua, câți sunteți și ce bagaje aveți. Prețul și ora de preluare se stabilesc la telefon sau pe WhatsApp. Detalii despre drum ai pe pagina de <a href="/transport-persoane-romania-germania">transport persoane România – Germania</a>.</p>`,
+    faq: [
+      ["Am nevoie de permis de muncă pentru cules în Germania?", "Nu. Ca cetățean român, deci cetățean al Uniunii Europene, poți lucra sezonier în Germania fără viză și fără permis de muncă."],
+      ["Cât e salariul minim pentru sezonieri în Germania în 2027?", "14,60 euro brut pe oră, de la 1 ianuarie 2027. Se aplică și la munca plătită la bucată: câștigul nu poate coborî sub salariul minim pentru orele lucrate."],
+      ["Câte zile pot lucra sezonier fără contribuții sociale?", "În agricultură, cel mult 15 săptămâni sau 90 de zile lucrătoare într-un an calendaristic. Scutirea depinde și de situația ta, de exemplu dacă ești șomer înregistrat sau în concediu fără plată."],
+      ["Unde găsesc chestionarul pentru munca sezonieră în Germania?", "Pe site-ul Bundesagentur für Arbeit există un PDF în germană și română. Îl completezi cu date reale și îl trimiți angajatorului german, dacă nu ai formularul A1."],
+      ["Angajatorul îmi poate reține banii de cazare din salariu?", "Da, dacă reținerea e prevăzută în contract și apare pe fluturașul de salariu. Trebuie să îți rămână destui bani de trai în fiecare lună."],
+      ["Mă puteți duce direct la fermă?", "Da, mergem de la adresă la adresă în Germania. Trimite localitatea pe WhatsApp la 0790 752 888, iar prețul și ora de preluare le stabilim acolo sau la telefon."],
+    ],
+  },
 ];
